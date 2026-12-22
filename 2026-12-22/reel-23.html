@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<!--
+  TEMPLATE REELS KARTUN senjahari66 (format sejak 21 Des 2026) — versi animasi + subtitle mengikuti narasi
+  Ubah HANYA objek window.REEL. Semua waktu dalam detik, dihitung dari awal VIDEO.
+  - durasi : panjang video (= durasi narasi + 2,5 dtk, minimal 18)
+  - jeda   : narasi mulai pada detik ini di video (tambah_suara.py memakai 0.4)
+  - kata   : (dianjurkan) daftar kata narasi dari ElevenLabs creative_get_flow_run_status → media[0].words
+             [{text,start,end}] (waktu narasi; jeda ditambahkan otomatis). Subtitle bawah muncul kata per kata
+             tepat saat dibacakan, kata yang sedang dibaca berwarna kuning.
+             Bila kata kosong, dipakai teks "bawah" per adegan.
+  - adegan : [{mulai, selesai, atas, label, bawah?, arab?, sumber?, pose, napas?}]
+      atas  = teks besar bulat di atas (2-4 kata); label = pita merah muda (1-3 kata, boleh "")
+      arab/sumber = kartu dalil (opsional)
+      pose  = "duduk" (tangan di pangkuan) | "doa" (tangan menengadah) | "tunduk" (kepala menunduk)
+      napas = true → lingkaran panduan napas mengembang-mengempis di sekitar tokoh
+  - pelita: true = pelita yang nyalanya membesar sepanjang video
+-->
+<script>
+window.REEL = window.REEL || {"durasi": 34.6, "jeda": 0.4, "pelita": true, "adegan": [{"mulai": 0, "selesai": 4.9, "atas": "Ketiduran?", "label": "belum salat", "pose": "duduk"}, {"mulai": 4.9, "selesai": 17.2, "atas": "Kata Nabi...", "label": "", "arab": "مَنْ نَسِيَ صَلَاةً أَوْ نَامَ عَنْهَا<br>فَكَفَّارَتُهَا أَنْ يُصَلِّيَهَا<br>إِذَا ذَكَرَهَا", "sumber": "HR. Muslim no. 684", "pose": "tunduk"}, {"mulai": 17.2, "selesai": 25.0, "atas": "pelan-pelan...", "label": "wudu, salat", "pose": "duduk"}, {"mulai": 25.0, "selesai": 29.2, "atas": "Tarik napas...", "label": "ikuti ya", "pose": "doa", "napas": true}, {"mulai": 29.2, "selesai": 34.6, "atas": "Ikuti senjahari", "label": "setiap senja", "pose": "doa"}], "kata": [{"text": "Ketiduran,", "start": 0, "end": 0.72}, {"text": "belum", "start": 0.96, "end": 1.168}, {"text": "salat?", "start": 1.2, "end": 1.68}, {"text": "Tenang,", "start": 1.76, "end": 2.96}, {"text": "jangan", "start": 3, "end": 3.2}, {"text": "panik", "start": 3.28, "end": 3.44}, {"text": "dulu,", "start": 3.52, "end": 3.92}, {"text": "ya.", "start": 4.08, "end": 4.48}, {"text": "Rasulullah", "start": 4.72, "end": 5.2}, {"text": "bersabda:", "start": 5.32, "end": 5.84}, {"text": "Barang", "start": 6.24, "end": 6.48}, {"text": "siapa", "start": 6.56, "end": 6.88}, {"text": "lupa", "start": 6.96, "end": 7.2}, {"text": "salat", "start": 7.28, "end": 7.76}, {"text": "atau", "start": 7.84, "end": 8.04}, {"text": "tertidur", "start": 8.08, "end": 8.64}, {"text": "darinya,", "start": 8.72, "end": 9.52}, {"text": "maka", "start": 9.6, "end": 9.84}, {"text": "tebusannya", "start": 9.92, "end": 10.48}, {"text": "adalah", "start": 10.56, "end": 10.96}, {"text": "ia", "start": 11.12, "end": 11.36}, {"text": "salat", "start": 11.44, "end": 11.84}, {"text": "ketika", "start": 11.92, "end": 12.24}, {"text": "ingat.", "start": 12.32, "end": 12.72}, {"text": "Hadis", "start": 13.12, "end": 13.44}, {"text": "riwayat", "start": 13.52, "end": 13.84}, {"text": "Muslim,", "start": 13.92, "end": 14.48}, {"text": "nomor", "start": 14.6, "end": 14.88}, {"text": "enam", "start": 14.96, "end": 15.12}, {"text": "ratus", "start": 15.2, "end": 15.44}, {"text": "delapan", "start": 15.6, "end": 15.84}, {"text": "puluh", "start": 15.92, "end": 16.08}, {"text": "empat.", "start": 16.16, "end": 16.64}, {"text": "Jadi,", "start": 16.96, "end": 17.64}, {"text": "pelan-pelan...", "start": 17.76, "end": 19.12}, {"text": "bangun,", "start": 19.28, "end": 20.16}, {"text": "ambil", "start": 20.24, "end": 20.48}, {"text": "wudu,", "start": 20.56, "end": 21.28}, {"text": "lalu", "start": 21.32, "end": 21.52}, {"text": "salat.", "start": 21.6, "end": 22.08}, {"text": "Tapi", "start": 22.4, "end": 22.8}, {"text": "jangan", "start": 22.88, "end": 23.12}, {"text": "sengaja", "start": 23.16, "end": 23.44}, {"text": "menunda,", "start": 23.52, "end": 24}, {"text": "ya.", "start": 24.16, "end": 24.56}, {"text": "Tarik", "start": 24.8, "end": 25.04}, {"text": "napas,", "start": 25.12, "end": 26.16}, {"text": "ucapkan:", "start": 26.24, "end": 26.96}, {"text": "Astaghfirullah.", "start": 27.28, "end": 28.56}, {"text": "Ikuti", "start": 28.96, "end": 29.28}, {"text": "senjahari,", "start": 29.36, "end": 30.16}, {"text": "untuk", "start": 30.24, "end": 30.48}, {"text": "renungan", "start": 30.56, "end": 30.96}, {"text": "setiap", "start": 31.04, "end": 31.44}, {"text": "senja.", "start": 31.56, "end": 32.16}]};
+</script>
+<style>
+@font-face{font-family:Fredoka;font-weight:700;src:url(FONTDIR/fredoka/files/fredoka-latin-700-normal.woff2)}
+@font-face{font-family:Fredoka;font-weight:600;src:url(FONTDIR/fredoka/files/fredoka-latin-600-normal.woff2)}
+@font-face{font-family:Amiri;font-weight:700;src:url(FONTDIR/amiri/files/amiri-arabic-700-normal.woff2)}
+:root{--ink:#2B2340}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1E1B3A}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Fredoka,sans-serif}
+#world{position:absolute;inset:0;transform-origin:50% 62%}
+.sky{position:absolute;inset:-60px;background:linear-gradient(#26224A 0%,#3E3366 30%,#7A5A8C 52%,#C98B8F 66%,#E9B08A 72%)}
+#dark{background:linear-gradient(#141230 0%,#25204A 35%,#4A3B6E 60%,#7D5E86 72%);opacity:0}
+.beam{position:absolute;left:330px;top:-100px;width:420px;height:1500px;background:linear-gradient(rgba(255,240,220,.2),rgba(255,240,220,0));transform:skewX(-6deg);filter:blur(18px)}
+#moon{position:absolute;right:70px;top:110px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 45% 40%,#FFF8E1,#F6E7B8 70%);border:8px solid var(--ink)}
+#moon i{position:absolute;border-radius:50%;background:rgba(220,200,150,.45)}
+.star,.petal,.fly,.cloud,#shoot{position:absolute}
+.star{width:10px;height:10px;border-radius:50%;background:#FFF6D8}
+.petal{width:22px;height:34px;border-radius:50%;background:#F4F0FF;opacity:.85;z-index:3}
+.fly{width:14px;height:14px;border-radius:50%;background:#FFE58A;box-shadow:0 0 18px 8px rgba(255,220,120,.55);z-index:3}
+.cloud{height:70px;border-radius:40px;background:rgba(255,240,245,.16)}
+#shoot{width:220px;height:5px;border-radius:3px;background:linear-gradient(90deg,rgba(255,255,255,0),#FFF6D8);transform-origin:right center;opacity:0}
+.hills{position:absolute;left:-40px;top:1080px;width:1160px}
+.ground{position:absolute;left:-60px;top:1260px;width:1200px;height:720px;background:linear-gradient(#3D5A4E,#2C4238)}
+.lake{position:absolute;left:-60px;top:1190px;width:1200px;height:90px;background:linear-gradient(#5D5A86,#4B4C78)}
+.lake i{position:absolute;height:5px;border-radius:3px;background:rgba(255,240,220,.35)}
+.grass{position:absolute;bottom:0;width:8px;border-radius:4px;background:#2C4238;transform-origin:bottom center}
+#tokoh{position:absolute;left:150px;top:960px;width:520px;height:670px;overflow:visible}
+#ring{position:absolute;left:410px;top:1300px;width:10px;height:10px;border-radius:50%;border:10px solid rgba(255,230,170,.75);box-shadow:0 0 40px 10px rgba(255,220,150,.35);opacity:0;transform:translate(-50%,-50%)}
+#ringtxt{position:absolute;left:0;right:0;top:860px;text-align:center;font-weight:700;font-size:56px;color:#FFE9B0;-webkit-text-stroke:7px var(--ink);paint-order:stroke fill;opacity:0;z-index:4}
+#pelita{position:absolute;right:90px;top:1120px;width:220px;height:350px;overflow:visible}
+/* teks */
+.adegan{position:absolute;inset:0;opacity:0}
+.atas{position:absolute;left:60px;right:60px;top:330px;text-align:center;font-weight:700;font-size:150px;line-height:1.02;color:#FFFDF6;letter-spacing:-.01em;-webkit-text-stroke:10px var(--ink);paint-order:stroke fill;text-shadow:0 12px 0 rgba(30,22,50,.55)}
+.atas .w{display:inline-block}
+.lwrap{position:relative;height:170px;margin-top:30px}
+.label{position:absolute;left:50%;top:0;padding:14px 56px 22px;background:#F29BB2;border:8px solid var(--ink);color:#FFFDF6;font-weight:600;font-size:110px;line-height:1;white-space:nowrap;box-shadow:0 10px 0 rgba(30,22,50,.45)}
+.arab{position:absolute;left:70px;right:70px;top:620px;padding:34px 30px 28px;text-align:center;direction:rtl;font-family:Amiri,serif;font-weight:700;font-size:80px;line-height:1.75;color:#FFFDF6;background:rgba(30,24,58,.62);border:6px solid rgba(255,253,246,.85);border-radius:40px}
+.sumber{display:block;direction:ltr;font-family:Fredoka;font-weight:600;font-size:40px;line-height:1.2;color:#FFD36E;margin-top:8px}
+#sub{position:absolute;left:50px;right:50px;bottom:140px;text-align:center;font-weight:700;font-size:76px;line-height:1.14;color:#FFFDF6;-webkit-text-stroke:9px var(--ink);paint-order:stroke fill;text-shadow:0 8px 0 rgba(30,22,50,.5);z-index:6}
+#sub span{display:inline-block;margin:0 .14em}
+#sub span.now{color:#FFD36E}
+.wm{position:absolute;left:0;right:0;top:1850px;text-align:center;font-weight:600;font-size:38px;color:rgba(255,253,246,.8);-webkit-text-stroke:5px rgba(43,35,64,.7);paint-order:stroke fill;z-index:6}
+</style></head><body><div id="stage">
+<div id="world">
+ <div class="sky"></div><div class="sky" id="dark"></div>
+ <div class="beam" id="beam"></div>
+ <div id="stars"></div><div id="clouds"></div><div id="shoot"></div>
+ <div id="moon"><i style="left:40px;top:50px;width:34px;height:34px"></i><i style="left:105px;top:95px;width:22px;height:22px"></i><i style="left:60px;top:120px;width:16px;height:16px"></i></div>
+ <svg class="hills" viewBox="0 0 1160 220" width="1160" height="220"><path d="M0 150 C180 40 330 60 470 120 C600 170 720 60 860 70 C960 78 1060 110 1160 130 L1160 220 L0 220Z" fill="#2E3350" stroke="#2B2340" stroke-width="6"/></svg>
+ <div class="lake" id="lake"></div>
+ <div class="ground" id="ground"></div>
+ <div id="ring"></div>
+ <svg id="tokoh" viewBox="0 0 520 670">
+  <g stroke="#2B2340" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M30 600 L490 600 L520 660 L0 660Z" fill="#8E7CC3"/>
+   <path d="M60 610 L460 610 L482 650 L38 650Z" fill="none" stroke="#F2C14E" stroke-width="6"/>
+   <g id="badan">
+    <path d="M140 350 C112 435 100 520 84 600 L436 600 C420 520 408 435 380 350 C352 312 168 312 140 350Z" fill="#F7F4EE"/>
+    <path d="M56 620 C56 562 150 552 260 562 C370 552 464 562 464 620 C464 656 56 656 56 620Z" fill="#F7F4EE"/>
+    <path d="M260 332 L260 480" fill="none" stroke-width="6"/>
+    <circle cx="260" cy="378" r="8" fill="#2B2340" stroke="none"/><circle cx="260" cy="420" r="8" fill="#2B2340" stroke="none"/><circle cx="260" cy="462" r="8" fill="#2B2340" stroke="none"/>
+    <g id="kepala">
+     <ellipse cx="260" cy="220" rx="120" ry="124" fill="#F1CDA6"/>
+     <ellipse cx="190" cy="262" rx="24" ry="15" fill="#F4A9A8" stroke="none" opacity=".7"/>
+     <ellipse cx="330" cy="262" rx="24" ry="15" fill="#F4A9A8" stroke="none" opacity=".7"/>
+     <path d="M140 198 C140 108 196 76 260 76 C324 76 380 108 380 198 C316 175 204 175 140 198Z" fill="#FBFAF7"/>
+    </g>
+    <g id="tg-duduk"><ellipse cx="205" cy="560" rx="46" ry="28" fill="#F1CDA6"/><ellipse cx="315" cy="560" rx="46" ry="28" fill="#F1CDA6"/></g>
+    <g id="tg-doa"><path d="M172 440 C158 392 162 356 190 336 C210 354 219 392 224 440Z" fill="#F1CDA6"/><path d="M348 440 C362 392 358 356 330 336 C310 354 301 392 296 440Z" fill="#F1CDA6"/>
+      <path d="M150 486 C164 450 188 440 224 440 L224 468 C196 472 178 486 168 508Z" fill="#F7F4EE"/><path d="M370 486 C356 450 332 440 296 440 L296 468 C324 472 342 486 352 508Z" fill="#F7F4EE"/></g>
+   </g>
+  </g>
+ </svg>
+ <svg id="pelita" viewBox="0 0 220 350">
+  <g stroke="#2B2340" stroke-width="8" stroke-linejoin="round">
+   <ellipse cx="110" cy="140" rx="70" ry="80" fill="rgba(255,210,120,.28)" stroke="none" id="cahaya"/>
+   <path id="api" d="M110 64 C140 112 150 140 110 188 C70 140 80 112 110 64Z" fill="#FFB547"/>
+   <path d="M52 196 L168 196 L150 250 L70 250Z" fill="#C9874A"/>
+   <path d="M34 250 L186 250 L172 288 L48 288Z" fill="#E0A15E"/>
+   <rect x="78" y="288" width="64" height="38" fill="#C9874A"/>
+  </g>
+ </svg>
+</div>
+<div id="ringtxt"></div>
+<div id="scenes" style="position:absolute;inset:0;z-index:5"></div>
+<div id="sub"></div>
+<div class="wm">@senjahari66</div>
+</div>
+<script>
+const R=window.REEL, D=R.durasi, J=R.jeda||0;
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=clamp(x);return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2};
+const back=x=>{x=clamp(x);const c=1.7,c3=c+1;return 1+c3*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let sd=7;const rnd=()=>((sd=(sd*9301+49297)%233280)/233280);
+// elemen dekor deterministik
+const stars=[],petals=[],flies=[],clouds=[],grass=[];
+for(let i=0;i<30;i++){const e=document.createElement('div');e.className='star';const z=.6+rnd()*.9;e.style.width=e.style.height=10*z+'px';e.style.left=rnd()*1080+'px';e.style.top=rnd()*900+'px';$('stars').appendChild(e);stars.push({e,ph:rnd()*6.28,sp:1+rnd()*2})}
+for(let i=0;i<3;i++){const e=document.createElement('div');e.className='cloud';const w=260+rnd()*200;e.style.width=w+'px';e.style.top=(420+i*170+rnd()*60)+'px';$('clouds').appendChild(e);clouds.push({e,x0:rnd()*1300-200,sp:12+rnd()*14,w})}
+for(let i=0;i<18;i++){const e=document.createElement('div');e.className='petal';$('stage').appendChild(e);petals.push({e,x:rnd()*1300,per:8+rnd()*7,ph:rnd(),sc:.6+rnd()*.6,sw:30+rnd()*50})}
+for(let i=0;i<12;i++){const e=document.createElement('div');e.className='fly';$('world').appendChild(e);flies.push({e,x:60+rnd()*960,y:1150+rnd()*500,ax:30+rnd()*60,ay:20+rnd()*40,f:.3+rnd()*.5,ph:rnd()*6.28})}
+for(let i=0;i<5;i++){const e=document.createElement('i');e.style.left=(rnd()*1000)+'px';e.style.top=(15+rnd()*60)+'px';e.style.width=(100+rnd()*180)+'px';$('lake').appendChild(e)}
+for(let i=0;i<40;i++){const e=document.createElement('div');e.className='grass';e.style.left=(rnd()*1200)+'px';e.style.height=(30+rnd()*50)+'px';e.style.bottom=(640+rnd()*40)+'px';$('ground').appendChild(e);grass.push({e,ph:rnd()*6.28})}
+if(!R.pelita)$('pelita').style.display='none';
+// adegan
+const scenes=R.adegan.map((a,i)=>{
+  const d=document.createElement('div');d.className='adegan';
+  const words=a.atas.split(' ').map(w=>'<span class="w">'+w+'</span>').join(' ');
+  let h='<div class="atas">'+words+(a.label?'<div class="lwrap"><div class="label">'+a.label+'</div></div>':'')+'</div>';
+  if(a.arab)h+='<div class="arab">'+a.arab+(a.sumber?'<span class="sumber">'+a.sumber+'</span>':'')+'</div>';
+  d.innerHTML=h;$('scenes').appendChild(d);
+  return {a,d,ws:[...d.querySelectorAll('.atas .w')],lb:d.querySelector('.label'),ar:d.querySelector('.arab')};
+});
+// subtitle: kelompokkan kata per kalimat (maks ~7 kata)
+const K=(R.kata||[]).map(k=>({text:k.text,s:k.start+J,e:k.end+J}));
+const groups=[];let g=[];
+K.forEach((k,i)=>{g.push(k);const end=/[.?!]$/.test(k.text)||(g.length>=7&&/[,:]$/.test(k.text))||g.length>=9;if(end||i===K.length-1){groups.push(g);g=[]}});
+function subAt(t){
+  if(!K.length){const a=R.adegan.find(x=>t>=x.mulai&&t<x.selesai);return a&&a.bawah?a.bawah:''}
+  let gi=groups.findIndex((gr,i)=>t<(groups[i+1]?groups[i+1][0].s-0.05:D+1));
+  if(gi<0)gi=groups.length-1;
+  const gr=groups[gi];if(t<gr[0].s-0.15)return '';
+  return gr.map(k=>{if(t<k.s-0.05)return '';const p=back((t-k.s+0.05)/0.25);const now=t>=k.s-0.05&&t<k.e+0.1;
+    return '<span class="'+(now?'now':'')+'" style="transform:translateY('+(1-p)*30+'px) scale('+(0.7+0.3*p)+');opacity:'+clamp(p*1.5)+'">'+k.text+'</span>'}).join('');
+}
+let lastPose=null,poseT=0;
+window.setT=function(t){
+  // kamera: zoom pelan + sedikit geser
+  $('world').style.transform='scale('+(1+0.07*t/D)+') translateX('+(Math.sin(t*0.25)*8)+'px)';
+  $('dark').style.opacity=0.8*t/D;
+  $('beam').style.opacity=0.6+0.4*Math.sin(t*0.9);
+  $('moon').style.transform='translateY('+(-50*t/D)+'px)';
+  $('moon').style.boxShadow='0 0 '+(80+30*Math.sin(t*1.3))+'px '+(26+10*Math.sin(t*1.3))+'px rgba(255,236,190,.38)';
+  stars.forEach(s=>s.e.style.opacity=0.3+0.7*(0.5+0.5*Math.sin(t*s.sp+s.ph)));
+  clouds.forEach(c=>{let x=((c.x0+c.sp*t)%(1080+c.w+200))-c.w-100;c.e.style.transform='translateX('+x+'px)'});
+  petals.forEach(p=>{const u=((t/p.per+p.ph)%1);p.e.style.transform='translate('+(p.x-160*u+Math.sin(u*12+p.ph*6)*p.sw)+'px,'+(-60+2050*u)+'px) rotate('+(540*u)+'deg) scale('+p.sc+')'});
+  flies.forEach(f=>{f.e.style.transform='translate('+(f.x+Math.sin(t*f.f+f.ph)*f.ax)+'px,'+(f.y+Math.cos(t*f.f*1.3+f.ph)*f.ay)+'px)';f.e.style.opacity=0.35+0.65*(0.5+0.5*Math.sin(t*2.2+f.ph))});
+  [...$('lake').children].forEach((e,i)=>e.style.transform='translateX('+Math.sin(t*1.5+i)*16+'px)');
+  grass.forEach(g=>g.e.style.transform='rotate('+Math.sin(t*1.6+g.ph)*8+'deg)');
+  // bintang jatuh setiap 7 dtk
+  const u=(t%7)/1.1;$('shoot').style.opacity=u<1?Math.sin(u*Math.PI):0;
+  $('shoot').style.transform='translate('+(820-700*u)+'px,'+(120+260*u)+'px) rotate(-20deg)';
+  // adegan aktif
+  const ai=Math.max(0,R.adegan.findIndex(x=>t>=x.mulai&&t<x.selesai));const idx=t>=D?R.adegan.length-1:ai;
+  scenes.forEach((s,i)=>{
+    const a=s.a,first=i===0,last=i===R.adegan.length-1;
+    const tin=first?1:(t-a.mulai)/0.6, tout=last?0:(t-(a.selesai-0.45))/0.45;
+    const vis=(t>=a.mulai&&t<a.selesai)||(last&&t>=a.selesai);
+    s.d.style.opacity=vis?clamp(tin*3)*(1-clamp(tout)):0;
+    s.d.style.transform='translateY('+(-60*clamp(tout))+'px)';
+    s.ws.forEach((w,k)=>{const p=first&&t<0.01?1:back((t-a.mulai-k*0.12)/0.5);const fl=Math.sin(t*2+k)*4;
+      w.style.transform=(first?'':'scale('+(0.4+0.6*p)+') ')+'translateY('+fl+'px) rotate('+Math.sin(t*1.7+k)*1.5+'deg)'});
+    if(s.lb){const p=first?1:back((t-a.mulai-0.35)/0.5);s.lb.style.transform='translateX(-50%) rotate('+(-2+Math.sin(t*2.4)*2.5)+'deg) scale('+(first?1:p)+')'}
+    if(s.ar){const p=ease((t-a.mulai-0.3)/0.7);s.ar.style.transform='translateY('+(80*(1-p))+'px)';s.ar.style.opacity=p}
+  });
+  // pose tokoh dengan transisi 0,7 dtk
+  const pose=(R.adegan[idx]||{}).pose||'doa';
+  const a=R.adegan[idx];const tp=clamp((t-a.mulai)/0.7);
+  const prev=idx>0?(R.adegan[idx-1].pose||'doa'):pose;
+  const up=(pose==='doa'?ease(tp):0)+(prev==='doa'&&pose!=='doa'?1-ease(tp):0);
+  $('tg-doa').style.transform='translateY('+(120*(1-up))+'px)';$('tg-doa').style.opacity=up;
+  $('tg-duduk').style.opacity=1-up;
+  const nod=(pose==='tunduk'?ease(tp):0)+(prev==='tunduk'&&pose!=='tunduk'?1-ease(tp):0);
+  const br=Math.sin(t*Math.PI*2/4);
+  $('kepala').setAttribute('transform','translate(0,'+(nod*22+br*3)+') rotate('+(Math.sin(t*0.8)*3+nod*4)+' 260 300)');
+  $('badan').setAttribute('transform','translate(260 600) rotate('+(Math.sin(t*0.6)*1.6)+') scale('+(1+0.01*br)+','+(1+0.022*br)+') translate(-260 -600)');
+  // panduan napas
+  const nap=a.napas?clamp((t-a.mulai)/0.6)*(1-clamp((t-(a.selesai-0.5))/0.5)):0;
+  const ph=(t-a.mulai)%6/6, sz=ph<.5?ease(ph*2):1-ease((ph-.5)*2);
+  $('ring').style.opacity=nap;$('ring').style.width=$('ring').style.height=(300+520*sz)+'px';
+  $('ringtxt').style.opacity=nap;$('ringtxt').textContent=ph<.5?'tarik napas...':'hembuskan...';
+  // pelita
+  const k=.35+.75*clamp(t/D),fl=1+0.06*Math.sin(t*17)+0.04*Math.sin(t*29);
+  $('api').setAttribute('transform','translate(110 188) scale('+(k*fl)+','+(k*(2-fl))+') translate(-110 -188)');
+  $('cahaya').setAttribute('rx',40+60*k*fl);$('cahaya').setAttribute('ry',50+70*k*fl);
+  $('sub').innerHTML=subAt(t);
+};
+window.setT(0);
+</script></body></html>
